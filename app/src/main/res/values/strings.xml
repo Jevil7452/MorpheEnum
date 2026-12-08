@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">MorpheEnum</string>
+
+    <!-- Home -->
+    <string name="home_title">Find patch sources for your apps</string>
+    <string name="home_body">Scans the apps installed on this device, looks them up on morphe-patches.software and adds every matching patch source to Morphe.</string>
+    <string name="setting_include_system">Include system apps</string>
+    <string name="setting_auto_continue">Open the next source automatically when you come back</string>
+    <string name="setting_use_root">Read Morphe\'s sources with root</string>
+    <string name="setting_use_root_hint">Hides sources Morphe already has. Grant MorpheEnum root in KernelSU or Magisk first. Without root, MorpheEnum hides the sources it opened before.</string>
+    <plurals name="history_count">
+        <item quantity="one">MorpheEnum has opened %d source before.</item>
+        <item quantity="other">MorpheEnum has opened %d sources before.</item>
+    </plurals>
+    <string name="action_forget_history">Forget</string>
+    <string name="action_scan">Scan installed apps</string>
+    <string name="status_scanning">Scanning installed apps…</string>
+    <plurals name="status_fetching">
+        <item quantity="one">Looking up patches for %d app…</item>
+        <item quantity="other">Looking up patches for %d apps…</item>
+    </plurals>
+    <string name="error_catalog">Couldn\'t load the patch catalog: %1$s</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Review -->
+    <plurals name="review_summary_sources">
+        <item quantity="one">%d patch source</item>
+        <item quantity="other">%d patch sources</item>
+    </plurals>
+    <plurals name="review_summary_apps">
+        <item quantity="one">for %d installed app</item>
+        <item quantity="other">for %d installed apps</item>
+    </plurals>
+    <string name="review_stale">Offline: showing the last downloaded catalog.</string>
+    <string name="review_empty">No patch sources found for your apps.</string>
+    <string name="review_all_added">Every patch source for your apps is already added.</string>
+    <string name="known_from_morphe">Sources Morphe already has are hidden.</string>
+    <string name="known_from_history">Sources MorpheEnum opened before are hidden.</string>
+    <string name="root_no_root">Couldn\'t get root, so MorpheEnum\'s own history was used instead. Grant MorpheEnum root in KernelSU or Magisk.</string>
+    <string name="root_permission_denied">Root can\'t read Morphe\'s files, so MorpheEnum\'s own history was used instead. In KernelSU, give MorpheEnum\'s root profile its default capabilities.</string>
+    <string name="root_no_database">Morphe\'s source list wasn\'t found, so MorpheEnum\'s own history was used instead.</string>
+    <string name="root_failed">Couldn\'t read Morphe\'s source list, so MorpheEnum\'s own history was used instead.</string>
+    <plurals name="action_show_added">
+        <item quantity="one">Show %d already added</item>
+        <item quantity="other">Show %d already added</item>
+    </plurals>
+    <string name="action_hide_added">Hide already added</string>
+    <string name="status_added">Added</string>
+    <string name="action_back">Back</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_select_none">Select none</string>
+    <plurals name="source_patches">
+        <item quantity="one">%d patch</item>
+        <item quantity="other">%d patches</item>
+    </plurals>
+    <plurals name="source_stars">
+        <item quantity="one">%d star</item>
+        <item quantity="other">%d stars</item>
+    </plurals>
+    <string name="source_for_apps">For: %1$s</string>
+    <string name="trust_warning">Only add sources from authors you trust. Patch sources can modify your apps.</string>
+    <plurals name="action_add_sources">
+        <item quantity="one">Add %d source to Morphe</item>
+        <item quantity="other">Add %d sources to Morphe</item>
+    </plurals>
+
+    <!-- Queue -->
+    <string name="queue_progress">%1$d of %2$d</string>
+    <string name="queue_next">Next: %1$s</string>
+    <string name="queue_waiting">Confirm the source in Morphe, then come back here.</string>
+    <string name="action_add_next">Add next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_continue">Continue</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_opened">Opened</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="error_launch">Nothing on this device can open the link for %1$s.</string>
+
+    <!-- Done -->
+    <string name="done_title">All done</string>
+    <string name="done_summary">Opened %1$d, skipped %2$d.</string>
+    <string name="done_note">MorpheEnum can\'t see whether Morphe accepted each source. Check the Sources list in Morphe.</string>
+    <string name="action_done">Done</string>
+
+    <string name="host_github">GitHub</string>
+    <string name="host_gitlab">GitLab</string>
+    <string name="host_codeberg">Codeberg</string>
+</resources>

@@ -1,0 +1,56 @@
+{
+  "bundles": [
+    {
+      "source": "github",
+      "repo": "alice/insta-patches",
+      "name": "alice",
+      "deepLink": "https://morphe.software/add-source?github=alice/insta-patches",
+      "targetApps": ["com.instagram.android"],
+      "patchCount": 12,
+      "stars": 40,
+      "patches": [{ "name": "Hide ads", "default": true, "compatiblePackagesKey": 0 }],
+      "someFutureField": { "nested": true }
+    },
+    {
+      "source": "github",
+      "repo": "bob/social",
+      "deepLink": "https://morphe.software/add-source?github=bob/social",
+      "targetApps": ["com.instagram.android", "com.facebook.orca", "com.zhiliaoapp.musically"],
+      "patchCount": 30,
+      "stars": 5
+    },
+    {
+      "source": "gitlab",
+      "repo": "carol/maps",
+      "deepLink": "https://morphe.software/add-source?gitlab=carol/maps",
+      "targetApps": ["com.google.android.apps.maps"],
+      "patchCount": 3,
+      "stars": 1
+    },
+    {
+      "source": "codeberg",
+      "repo": "dave/messenger",
+      "deepLink": "https://morphe.software/add-source?codeberg=dave/messenger",
+      "targetApps": ["com.facebook.orca"],
+      "patchCount": 2,
+      "stars": null
+    },
+    {
+      "source": "github",
+      "repo": "erin/universal",
+      "deepLink": "https://morphe.software/add-source?github=erin/universal",
+      "targetApps": [],
+      "patchCount": 7,
+      "stars": 100
+    },
+    {
+      "source": "github",
+      "repo": "frank/no-link",
+      "targetApps": ["com.instagram.android"]
+    }
+  ],
+  "store": {},
+  "compatibilities": [],
+  "featured": [],
+  "downloadsIgnored": []
+}
