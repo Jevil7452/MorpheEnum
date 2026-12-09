@@ -86,6 +86,19 @@ lists them again, marked "Added" and unticked.
 - Auto-continue on return (default off).
 - Read Morphe's sources with root (default off).
 
+## App data in the file manager
+
+`AppDataDocumentsProvider` (a `DocumentsProvider`, authority `<applicationId>.documents`) adds a
+**MorpheEnum** location to the system file manager (DocumentsUI / Files) showing the app's data folder
+(`Context.dataDir`: `files/`, `cache/`, `shared_prefs/`, ...). Files can be opened, edited, created,
+renamed, moved and deleted there, e.g. to back up or edit `files/added_sources.json`.
+
+- Document IDs are paths relative to the data folder with a leading `/` (`/files/add_queue.json`);
+  `DocumentPaths` resolves them and refuses anything outside the folder (`..`, outward symlinks).
+- The provider is guarded by `MANAGE_DOCUMENTS`, so only the system file picker talks to it; other apps
+  get a file only when the user picks it for them.
+- Edits made while MorpheEnum is running are picked up the next time it reads the file (next scan).
+
 ## How the add-source link reaches Morphe (confirmed 2026-12-08)
 
 A plain `ACTION_VIEW` on `https://morphe.software/add-source?...` opens the browser: Morphe's link is not

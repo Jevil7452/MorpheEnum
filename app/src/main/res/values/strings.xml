@@ -84,6 +84,9 @@
     <string name="done_note">MorpheEnum can\'t see whether Morphe accepted each source. Check the Sources list in Morphe.</string>
     <string name="action_done">Done</string>
 
+    <!-- File manager location -->
+    <string name="documents_root_summary">App data</string>
+
     <string name="host_github">GitHub</string>
     <string name="host_gitlab">GitLab</string>
     <string name="host_codeberg">Codeberg</string>
